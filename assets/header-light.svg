@@ -1,0 +1,6 @@
+<svg width="880" height="104" viewBox="0 0 880 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="46" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2">Devtraycat</text>
+  <text x="880" y="44" text-anchor="end" fill="#59636E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.4">2021—2026</text>
+  <line x1="0" y1="68" x2="880" y2="68" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="0" y="94" fill="#59636E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400">Desktop graphics, small-model sandbox experiments, and real-time audio/vision tools.</text>
+</svg>
